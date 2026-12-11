@@ -1,6 +1,6 @@
 <!DOCTYPE html>
 
-<html lang="en" class="tharsis">
+<html lang="en">
 
 <head>
 
@@ -34,7 +34,7 @@
 
 </head>
 
-<body>
+<body class="tharsis">
 
   <main id="app" v-cloak>
 
@@ -575,7 +575,7 @@
     <div class="nasa-information" v-if="status === 'ready'">Rover data from: https://marsvista.dev/</div>
 
     <div class="github-information" v-if="status === 'ready'"><a
-        href="https://github.com/Tim-Mulhearn/mars-rover-photos" target="_blank"><span>GitHub</span></a></div>
+        href="https://github.com/Tim-Mulhearn/mars-rover-photos" target="\_blank"><span>GitHub</span></a></div>
 
   </main>
 
@@ -649,9 +649,9 @@
 
           if (!THEME_CLASSES.includes(themeId)) return;
 
-          document.documentElement.classList.remove(...THEME_CLASSES);
+          document.body.classList.remove(...THEME_CLASSES);
 
-          document.documentElement.classList.add(themeId);
+          document.body.classList.add(themeId);
 
           CURRENT_THEME.value = themeId;
 
