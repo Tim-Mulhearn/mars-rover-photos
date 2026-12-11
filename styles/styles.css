@@ -39,7 +39,7 @@
 
   /* Tharsis: volcanic iron oxide (red) */
   :root,
-  :root.tharsis {
+  body.tharsis {
     --main-body-background: #3A130B;   /* middle stop, also the fallback colour */
     --bg-top: #1E0805;
     --bg-bottom: #451710;
@@ -66,7 +66,7 @@
   }
 
   /* Noctis: Noctis Labyrinthus, dusk canyons (purple) */
-  :root.noctis {
+  body.noctis {
     --main-body-background: #2B1235;   /* middle stop, also the fallback colour */
     --bg-top: #180820;
     --bg-bottom: #371745;
@@ -93,7 +93,7 @@
   }
 
   /* Cydonia: polar ice and old shorelines (blue) */
-  :root.cydonia {
+  body.cydonia {
     --main-body-background: #0A2B3A;   /* middle stop, also the fallback colour */
     --bg-top: #051822;
     --bg-bottom: #0E3547;
@@ -120,7 +120,7 @@
   }
 
   /* Jezero: the dry river delta (green) */
-  :root.jezero {
+  body.jezero {
     --main-body-background: #0B2A21;   /* middle stop, also the fallback colour */
     --bg-top: #061710;
     --bg-bottom: #0F3529;
@@ -155,6 +155,10 @@
     -webkit-text-size-adjust: 100%;
     background-color: var(--main-body-background);
   }
+
+  html:has(body.noctis)  { background-color: #2B1235; }
+  html:has(body.cydonia) { background-color: #0A2B3A; }
+  html:has(body.jezero)  { background-color: #0B2A21; }
 
   body {
     margin: 0;
