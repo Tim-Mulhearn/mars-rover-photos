@@ -147,14 +147,23 @@
   }
 
 
-  /* ==========================================================================
+/* ==========================================================================
     3. Base
     ========================================================================== */
 
-  html { -webkit-text-size-adjust: 100%; }
+  html {
+    -webkit-text-size-adjust: 100%;
+    background-color: #3A130B;
+  }
+
+  html:has(body.noctis)  { background-color: #2B1235; }
+  html:has(body.cydonia) { background-color: #0A2B3A; }
+  html:has(body.jezero)  { background-color: #0B2A21; }
 
   body {
     margin: 0;
+    min-height: 100dvh;
+    display: flow-root;
 
     background-color: var(--main-body-background);
 
@@ -171,7 +180,7 @@
     -webkit-font-smoothing: antialiased;
     -moz-osx-font-smoothing: grayscale;
   }
-
+  
   main {
     width: min(88vw, 82rem);
     margin: 40px auto;
